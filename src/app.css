@@ -1,0 +1,48 @@
+:root {
+    --brand-orange: #EC7C26;
+    --brand-orange-hover: #d36a1b;
+    --brand-orange-light: rgba(236, 124, 38, 0.1);
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --glass-border: rgba(236, 124, 38, 0.2);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top right, #fff5ee 0%, #ffffff 100%);
+    color: #333;
+    min-height: 100vh;
+    padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Glassmorphism Card */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 2px solid var(--glass-border);
+    border-radius: 2rem;
+    box-shadow: 0 15px 35px rgba(236, 124, 38, 0.1);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Bubbly Buttons */
+.btn-bubbly {
+    background: var(--brand-orange);
+    color: white;
+    border-radius: 50px;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(236, 124, 38, 0.3);
+}
+
+.btn-bubbly:hover {
+    background: var(--brand-orange-hover);
+    transform: scale(1.05);
+    color: white;
+}
